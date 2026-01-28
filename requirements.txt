@@ -1,0 +1,7 @@
+ultralytics
+torch
+numpy<2
+pillow
+fastapi
+uvicorn
+opencv-python-headless
